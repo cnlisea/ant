@@ -92,11 +92,13 @@ func (a *App) DiscoveryRegister() error {
 				logs.String("name", name),
 				logs.String("ip", ip),
 				logs.Uint16("port", port),
+				logs.String("offline", metaData["offline"]),
 				logs.Error("err", err))
 			return err
 		}
 		logs.Info("discovery register success",
 			logs.String("name", name),
+			logs.String("offline", metaData["offline"]),
 			logs.String("ip", ip),
 			logs.Uint16("port", port))
 	}

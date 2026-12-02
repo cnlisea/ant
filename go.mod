@@ -1,6 +1,6 @@
 module github.com/cnlisea/ant
 
-go 1.18
+go 1.24.0
 
 require (
 	github.com/apache/rocketmq-client-go/v2 v2.1.2
@@ -9,10 +9,11 @@ require (
 	github.com/didi/gendry v1.9.0
 	github.com/go-chi/chi/v5 v5.3.2
 	github.com/go-sql-driver/mysql v1.10.1
+	github.com/gogo/protobuf v1.3.2
 	github.com/gomodule/redigo v1.9.3
 	github.com/gorilla/websocket v1.5.3
 	github.com/json-iterator/go v1.1.12
-	github.com/nacos-group/nacos-sdk-go/v2 v2.3.5
+	github.com/nacos-group/nacos-sdk-go/v2 v2.3.6
 	github.com/pelletier/go-toml/v2 v2.0.0
 	github.com/rpcxio/rpcx-nacos v0.0.0-20220327105555-9ed88c3146d4
 	github.com/smallnest/rpcx v1.9.3
@@ -66,7 +67,6 @@ require (
 	github.com/go-ping/ping v1.2.0 // indirect
 	github.com/go-stack/stack v1.8.0 // indirect
 	github.com/godzie44/go-uring v0.0.0-20220926161041-69611e8b13d5 // indirect
-	github.com/gogo/protobuf v1.3.2 // indirect
 	github.com/golang/mock v1.6.0 // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
