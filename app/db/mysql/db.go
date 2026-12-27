@@ -4,7 +4,6 @@ import (
 	"context"
 	"database/sql"
 	"errors"
-
 	"github.com/didi/gendry/scanner"
 )
 
@@ -110,6 +109,12 @@ func (db *DB) Close(err *error) error {
 	tx := db._TxCtx(ctx)
 	if tx == nil {
 		return nil
+	}
+
+	recoverErr := recover()
+	if recoverErr != nil {
+		tx.Rollback()
+		panic(recoverErr)
 	}
 
 	if err != nil && *err != nil {
